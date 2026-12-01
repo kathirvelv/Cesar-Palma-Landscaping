@@ -141,19 +141,19 @@ export function Navbar() {
       {mobileOpen && (
         <div
           id="mobile-nav-drawer"
-          className="fixed inset-0 z-40 lg:hidden"
+          className="fixed top-20 inset-x-0 bottom-0 z-[60] lg:hidden"
           role="dialog"
           aria-modal="true"
           aria-label="Mobile Navigation"
         >
           {/* Backdrop */}
           <div
-            className="fixed inset-0 bg-[#0C2118]/50 backdrop-blur-xs"
+            className="fixed top-20 inset-x-0 bottom-0 bg-[#0C2118]/50 backdrop-blur-xs"
             onClick={() => setMobileOpen(false)}
           />
 
           {/* Panel */}
-          <div className="fixed top-20 inset-x-0 bottom-0 bg-[#F7F5F0] border-t border-[#E2DDD1] overflow-y-auto px-4 py-6 flex flex-col justify-between gap-6">
+          <div className="relative h-full bg-[#F7F5F0] border-t border-[#E2DDD1] overflow-y-auto px-4 py-6 pb-8 flex flex-col justify-between gap-6">
             <nav className="flex flex-col gap-1.5" aria-label="Mobile links">
               {NAV_LINKS.map((item) => (
                 <NavLink
