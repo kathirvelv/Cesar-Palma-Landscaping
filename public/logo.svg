@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" fill="none">
+  <rect x="4" y="4" width="64" height="64" rx="16" fill="#143326" />
+  <rect x="7.5" y="7.5" width="57" height="57" rx="13" stroke="#D4A253" stroke-opacity="0.4" stroke-width="1.5" />
+  <path
+    d="M36 17C36 17 28 26.5 28 31.5C28 35.9183 31.5817 39.5 36 39.5C40.4183 39.5 44 35.9183 44 31.5C44 26.5 36 17 36 17Z"
+    fill="#D4A253"
+  />
+  <path
+    d="M36 21.8C36 21.8 31.8 27.4 31.8 30.8C31.8 33.1196 33.6804 35 36 35C38.3196 35 40.2 33.1196 40.2 30.8C40.2 27.4 36 21.8 36 21.8Z"
+    fill="#143326"
+  />
+  <path
+    d="M15 44.5C22.5 39.5 30.5 39.5 38.5 43.5C45.5 47 51.5 46.5 57 42.5V50C57 53.866 53.866 57 50 57H22C18.134 57 15 53.866 15 50V44.5Z"
+    fill="#2F7A4D"
+  />
+  <path
+    d="M15 49.2C22 45.2 31 45.8 39.5 49.5C46.5 52.5 52 51.8 57 48.8V51.5C57 54.5376 54.5376 57 51.5 57H20.5C17.4624 57 15 54.5376 15 51.5V49.2Z"
+    fill="#58B378"
+  />
+  <text x="84" y="34" fill="#143326" font-family="Georgia, serif" font-size="22" font-weight="700" letter-spacing="0.4">CESAR PALMA</text>
+  <text x="85" y="53" fill="#2F7A4D" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="2.4">LANDSCAPING • EAST WAKE, NC</text>
+</svg>
